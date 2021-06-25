@@ -1,1 +1,1 @@
-Welcome to the Odyquest wiki!
+Most documentation is located in the repository, the wiki may contain some additional tipps and tricks.
